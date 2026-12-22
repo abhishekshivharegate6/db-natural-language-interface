@@ -1,0 +1,4 @@
+# Only the static page is published. The API in server.js needs the VPN and a
+# local Claude Code login, so it runs on your own computer with `npm start`.
+[build]
+  publish = "public"
