@@ -1,0 +1,17 @@
+{
+  "name": "db-chat",
+  "version": "1.0.0",
+  "description": "Ask your MySQL / Aurora MySQL database questions in plain English (read-only), powered by Claude Code.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/sqlguard.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
